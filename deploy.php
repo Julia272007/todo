@@ -3,7 +3,7 @@ namespace Deployer;
 require 'recipe/laravel.php';
 
 set('application', 'todo');
-set('repository', 'https://github.com/TU_USUARIO_GITHUB/todo.git');
+set('repository', 'https://github.com/Julia272007/todo.git');
 set('branch', 'main');
 set('git_tty', true);
 
@@ -14,9 +14,8 @@ host('52.87.185.247')
 
 after('deploy:failed', 'deploy:unlock');
 
-// SOLO PARA EL PRIMER DESPLIEGUE (bórrala después):
-task('artisan:migrate', function () {
-    writeln('Skipping artisan:migrate');
+after('artisan:migrate', function () {
+	writeln('Skipping artisan:migrate');
 });
 task('reload:php-fpm', function () {
     run('sudo systemctl restart php8.4-fpm');
