@@ -14,9 +14,6 @@ host('52.87.185.247')
 
 after('deploy:failed', 'deploy:unlock');
 
-after('artisan:migrate', function () {
-	writeln('Skipping artisan:migrate');
-});
 task('reload:php-fpm', function () {
     run('sudo systemctl restart php8.4-fpm');
 });
