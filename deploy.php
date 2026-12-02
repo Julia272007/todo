@@ -18,8 +18,7 @@ after('deploy:failed', 'deploy:unlock');
 task('artisan:migrate', function () {
     writeln('Skipping artisan:migrate');
 });
-
 task('reload:php-fpm', function () {
-    run('sudo systemctl restart php8.5-fpm');
+    run('sudo systemctl restart php8.4-fpm');
 });
 after('deploy', 'reload:php-fpm');
