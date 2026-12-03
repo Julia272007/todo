@@ -50,7 +50,7 @@
         ])
     </div>
 <footer style="text-align:center; padding:1rem;">
-        Desarrollado por Júlia Calabuig Moltó Prueba
+        Desarrollado por Júlia Calabuig Moltó Ejemplo
     </footer>
 </body>
 
