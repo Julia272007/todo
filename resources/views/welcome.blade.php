@@ -49,6 +49,9 @@
             'todos' => $todos,
         ])
     </div>
+<footer style="text-align:center; padding:1rem;">
+        Desarrollado por Júlia Calabuig Moltó
+    </footer>
 </body>
 
 </html>
